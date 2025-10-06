@@ -32,8 +32,6 @@ n_layer = 4 # 6 good
 dropout = 0.2
 # -----------------------------
 
-torch.manual_seed(1337)
-
 # Get the Dataset
 # wget https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt
 with open('datasets/tiny-shakespeare/input.txt', 'r', encoding='utf-8') as f:
